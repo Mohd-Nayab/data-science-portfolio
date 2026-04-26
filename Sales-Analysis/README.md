@@ -1,14 +1,20 @@
-# Retail Sales Analysis
+# Retail Sales Data Analysis
 
-## Objective
-Analyze sales data to identify trends and insights.
+## 📌 Objective
+Analyze retail sales data to identify trends, top-performing categories, and seasonal patterns.
 
-## Tools Used
-Python, Pandas, Matplotlib
+## 🛠 Tools Used
+- Python (Pandas, Matplotlib)
+- Jupyter Notebook
 
-## Key Insights
-- Sales peak in festive months
-- Technology category leads revenue
+## 📈 Key Insights
+- Sales peak during November and December (festive season)
+- Technology category generates highest revenue
+- Western region shows highest sales performance
 
-## Conclusion
-Data analysis helps identify profitable segments and seasonal demand.
+## 💡 Business Impact
+These insights can help businesses optimize inventory planning and marketing strategies.
+
+## 📂 Project Files
+- analysis.ipynb → Full analysis
+- data.csv → Dataset
