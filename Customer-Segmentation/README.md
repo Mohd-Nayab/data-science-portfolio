@@ -1,14 +1,15 @@
-# Customer Segmentation
+# Customer Segmentation using K-Means
 
-## Objective
+## 📌 Objective
 Segment customers based on income and spending behavior.
 
-## Tools Used
-Python, Scikit-learn
+## 🛠 Tools Used
+- Python (Pandas, Scikit-learn, Matplotlib)
 
-## Key Insights
+## 📊 Key Insights
 - Identified 5 customer segments
-- Premium users identified for targeted marketing
+- High income + high spending = premium customers
+- High income + low spending = potential target segment
 
-## Conclusion
-Clustering helps businesses improve targeting strategies.
+## 💡 Business Impact
+Helps businesses target customers more effectively and improve marketing ROI.
